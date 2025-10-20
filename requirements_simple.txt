@@ -1,0 +1,11 @@
+streamlit
+python-dotenv
+pandas
+scikit-learn
+tqdm
+nltk
+plotly
+altair
+numpy
+textblob
+vaderSentiment

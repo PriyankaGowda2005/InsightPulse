@@ -1,0 +1,51 @@
+id,feedback,customer_segment,rating,timestamp
+1,"The app crashes when I try to upload a photo. This is really frustrating!",Free,2,2024-01-15
+2,"Customer service was very helpful and quick to resolve my issue. Great experience!",Premium,5,2024-01-15
+3,"Would love a dark mode and better keyboard navigation. The current UI feels outdated.",Free,3,2024-01-16
+4,"The pricing is too high for what you get. Competitors offer better value.",Premium,2,2024-01-16
+5,"Great product overall, but the UI could be more intuitive. Takes time to learn.",Free,4,2024-01-17
+6,"App keeps freezing when I'm in the middle of important work. Very annoying.",Premium,1,2024-01-17
+7,"Love the new features! The team is doing great work. Keep it up!",Premium,5,2024-01-18
+8,"Can't find the settings menu. The navigation is confusing.",Free,2,2024-01-18
+9,"The search function doesn't work properly. Returns irrelevant results.",Free,2,2024-01-19
+10,"Excellent customer support team. They went above and beyond to help me.",Premium,5,2024-01-19
+11,"The app is too slow. Takes forever to load anything.",Free,1,2024-01-20
+12,"Need better offline functionality. Can't work without internet connection.",Premium,3,2024-01-20
+13,"The notification system is broken. I miss important updates.",Free,2,2024-01-21
+14,"Great value for money. The premium features are worth it.",Premium,4,2024-01-21
+15,"The mobile app is much better than the desktop version. Please improve desktop.",Free,3,2024-01-22
+16,"Too many bugs in the latest update. Please test more before releasing.",Premium,2,2024-01-22
+17,"The onboarding process is too complicated. Lost many users during setup.",Free,2,2024-01-23
+18,"Love the new dashboard design! Much cleaner and easier to use.",Premium,5,2024-01-23
+19,"The export feature doesn't work. Lost important data because of this.",Free,1,2024-01-24
+20,"The app is perfect for my needs. Highly recommend to others!",Premium,5,2024-01-24
+21,"The login process is too slow. Takes forever to authenticate.",Free,2,2024-01-25
+22,"Need more customization options. The interface is too rigid.",Premium,3,2024-01-25
+23,"The app crashes every time I try to sync my data. Very frustrating!",Free,1,2024-01-26
+24,"Great integration with other tools. Saves me a lot of time.",Premium,4,2024-01-26
+25,"The help documentation is outdated. Need better guides.",Free,2,2024-01-27
+26,"The app is too expensive for small businesses. Need a cheaper plan.",Premium,2,2024-01-27
+27,"Love the new collaboration features! Makes team work much easier.",Premium,5,2024-01-28
+28,"The app doesn't work on older devices. Need better compatibility.",Free,2,2024-01-28
+29,"The data backup feature is unreliable. Lost important files.",Premium,1,2024-01-29
+30,"The user interface is clean and modern. Easy to navigate.",Free,4,2024-01-29
+31,"The app is too complex for beginners. Need simpler version.",Free,2,2024-01-30
+32,"Excellent performance on mobile devices. Desktop needs improvement.",Premium,4,2024-01-30
+33,"The customer support chat is always busy. Need more staff.",Free,2,2024-01-31
+34,"The app has everything I need. Perfect for my workflow.",Premium,5,2024-01-31
+35,"The loading times are terrible. Need to optimize performance.",Free,1,2024-02-01
+36,"Great analytics features! Helps me track my progress.",Premium,4,2024-02-01
+37,"The app keeps logging me out. Very annoying security feature.",Free,2,2024-02-02
+38,"The pricing is fair for the features provided. Good value.",Premium,4,2024-02-02
+39,"The app is too buggy. Need more stable version.",Free,1,2024-02-03
+40,"Love the new update! Fixed many issues I had.",Premium,5,2024-02-03
+41,"The search results are not relevant. Need better algorithm.",Free,2,2024-02-04
+42,"The app is perfect for team collaboration. Highly recommend!",Premium,5,2024-02-04
+43,"The mobile app crashes frequently. Need to fix stability.",Free,1,2024-02-05
+44,"Great customer service! They respond quickly and helpfully.",Premium,5,2024-02-05
+45,"The app is too slow on my computer. Need better optimization.",Free,2,2024-02-06
+46,"The new features are amazing! Keep up the great work.",Premium,5,2024-02-06
+47,"The app doesn't save my preferences. Very frustrating!",Free,2,2024-02-07
+48,"The interface is intuitive and easy to use. Great design!",Premium,4,2024-02-07
+49,"The app keeps asking for permissions. Too many popups.",Free,2,2024-02-08
+50,"The app is worth every penny. Excellent value for money.",Premium,5,2024-02-08

@@ -1,0 +1,15 @@
+streamlit
+python-dotenv
+pandas
+scikit-learn
+tqdm
+nltk
+plotly
+altair
+numpy
+torch>=2.0.0
+transformers>=4.30.0
+sentence-transformers>=2.2.0
+textblob
+vaderSentiment
+huggingface_hub
